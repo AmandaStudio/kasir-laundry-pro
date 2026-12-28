@@ -1,0 +1,8 @@
+{
+  "appId": "com.amandastudio.kasirlaundrypro",
+  "appName": "Kasir Laundry Pro",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
