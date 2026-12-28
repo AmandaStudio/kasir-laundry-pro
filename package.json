@@ -1,0 +1,14 @@
+{
+  "name": "kasir-laundry-pro",
+  "version": "2.1.0",
+  "description": "Aplikasi POS & Manajemen Laundry dengan Cetak Bluetooth",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'Ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}
